@@ -1,3 +1,10 @@
+/**
+ * @file App.jsx
+ * @description Main entry point of the Swiss-Minimalist Expense Tracker.
+ * Manages high-level HashRouting, central Context providers, and strict
+ * route authentication guards (redirects logged-out states to /login).
+ */
+
 import React, { useContext } from 'react';
 import { HashRouter as Router, Routes, Route, NavLink, Navigate } from 'react-router-dom';
 import { ExpenseProvider, ExpenseContext } from './context/ExpenseContext';
